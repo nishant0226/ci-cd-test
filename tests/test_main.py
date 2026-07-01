@@ -11,3 +11,5 @@ def test_subtract_function():
     assert subtract(0, 0) == 0
     assert subtract(-1, -1) == 0
     assert subtract(10, 5) == 5
+
+print("New push")
